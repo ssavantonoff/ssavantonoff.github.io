@@ -1,0 +1,35 @@
+:root {
+  color-scheme: light;
+
+  --color-background: #fff;
+  --color-surface: #f5f5f7;
+  --color-text: #1d1d1f;
+  --color-secondary: #86868b;
+  --color-accent: #0071e3;
+  --color-muted-text: #616166;
+  --color-link: #005bb5;
+  --color-border: #dedee2;
+
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --text-body: 1rem;
+  --text-heading: clamp(2rem, 5vw, 3rem);
+  --line-height-body: 1.55;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --content-width: 62rem;
+  --radius: 0.5rem;
+  --duration-short: 150ms;
+}
+
+:root {
+  --wide-content: 76rem;
+  --page-gutter: clamp(1rem, 4vw, 3rem);
+  --header-height: 3.75rem;
+  --home-space: clamp(2.875rem, 6vw, 6rem);
+  --card-radius: clamp(0.875rem, 2vw, 1.5rem);
+  --soft-shadow: 0 0.7rem 2rem rgb(24 31 51 / 7%);
+}
